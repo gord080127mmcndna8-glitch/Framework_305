@@ -1,0 +1,25 @@
+body {
+    background-color: antiquewhite;
+}
+
+tablero {
+    width: 480px;
+    margin: 30px auto;
+    border: 3px solid black;
+}
+
+fila{
+    display: flex;
+}
+casilla_negra{
+    width: 60px;
+    height: 60px;
+    background-color: black;
+}
+
+casilla_blanca{
+    width: 60px;
+    height: 60px;
+    background-color:white;
+}
+
